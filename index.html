@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Natuaralview Photography - Hyderabad's premier luxury wedding, kids studio, maternity, and couple photographer. Cinematic, emotional, and timeless storytelling.">
+    <title>Natuaralview Photography | Premium Luxury Photography Studio Hyderabad</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Great+Vibes&family=Italiana&family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Vanilla CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Elegant Loading Screen -->
+    <div id="preloader">
+        <div class="preloader-content">
+            <h1 class="preloader-brand">NATUARALVIEW</h1>
+            <div class="preloader-line-wrapper">
+                <div class="preloader-line"></div>
+            </div>
+            <p class="preloader-subtitle">Crafting Timeless Visual Stories</p>
+        </div>
+    </div>
+
+    <!-- Transparent Glass Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                NATUARALVIEW <span class="logo-studio">STUDIO</span>
+            </a>
+            <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#kids-studio" class="nav-link">Kids Studio</a></li>
+                <li><a href="#wedding" class="nav-link">Wedding</a></li>
+                <li><a href="#locations" class="nav-link">Locations</a></li>
+                <li><a href="#blog" class="nav-link">Blog</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Fullscreen Cinematic Landing Page (Hero) -->
+    <header class="hero-section" id="home">
+        <!-- Slide 1: Wedding -->
+        <div class="hero-slide active">
+            <div class="slide-bg" style="background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.7)), url('images/hero_wedding.png');"></div>
+            <div class="hero-content">
+                <span class="hero-tag">Luxury Wedding Photography</span>
+                <h2 class="hero-quote">“Capturing emotions beyond photographs.”</h2>
+                <p class="hero-subtext">Premium wedding films & stories customized for your big day.</p>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn btn-primary">Book Consultation</a>
+                    <a href="#gallery" class="btn btn-outline">Explore Stories</a>
+                </div>
+            </div>
+        </div>
+        <!-- Slide 2: Kids Studio -->
+        <div class="hero-slide">
+            <div class="slide-bg" style="background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.7)), url('images/hero_kids.png');"></div>
+            <div class="hero-content">
+                <span class="hero-tag">Magical Kids Studio</span>
+                <h2 class="hero-quote">“Tiny moments. Infinite memories.”</h2>
+                <p class="hero-subtext">Cute props, theme setups, and comfortable environment for babies.</p>
+                <div class="hero-actions">
+                    <a href="#kids-studio" class="btn btn-primary">View Setup</a>
+                    <a href="#contact" class="btn btn-outline">Reserve Slot</a>
+                </div>
+            </div>
+        </div>
+        <!-- Slide 3: Maternity -->
+        <div class="hero-slide">
+            <div class="slide-bg" style="background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.7)), url('images/hero_maternity.png');"></div>
+            <div class="hero-content">
+                <span class="hero-tag">Elegant Maternity Shoot</span>
+                <h2 class="hero-quote">“Your story deserves cinematic perfection.”</h2>
+                <p class="hero-subtext">Celebrating the beautiful beginning of motherhood in luxury styles.</p>
+                <div class="hero-actions">
+                    <a href="#services" class="btn btn-primary">Our Packages</a>
+                    <a href="#contact" class="btn btn-outline">Enquire Now</a>
+                </div>
+            </div>
+        </div>
+        <!-- Slide 4: Outdoor Couple -->
+        <div class="hero-slide">
+            <div class="slide-bg" style="background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.7)), url('images/hero_couple.png');"></div>
+            <div class="hero-content">
+                <span class="hero-tag">Outdoor Couple Shoot</span>
+                <h2 class="hero-quote">“Every smile becomes a timeless memory.”</h2>
+                <p class="hero-subtext">Scenic outdoor couple portraits styled with cinematic lighting.</p>
+                <div class="hero-actions">
+                    <a href="#gallery" class="btn btn-primary">View Gallery</a>
+                    <a href="#contact" class="btn btn-outline">Contact Studio</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide Indicators -->
+        <div class="slide-indicators">
+            <span class="indicator active" data-slide="0"></span>
+            <span class="indicator" data-slide="1"></span>
+            <span class="indicator" data-slide="2"></span>
+            <span class="indicator" data-slide="3"></span>
+        </div>
+
+        <!-- Scroll Down Mouse Indicator -->
+        <a href="#about" class="scroll-indicator" aria-label="Scroll Down">
+            <span class="mouse">
+                <span class="wheel"></span>
+            </span>
+            <span class="scroll-text">Scroll Down</span>
+        </a>
+    </header>
+
+    <!-- Main Branding Banner -->
+    <section class="branding-banner">
+        <div class="container text-center">
+            <h1 class="branding-title">NATUARAL VIEW PHOTOGRAPHY</h1>
+            <p class="branding-subtitle">THE LUXURY ART OF VISUAL STORYTELLING</p>
+            <div class="thin-orange-line"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="split-layout">
+                <div class="left-side reveal-left">
+                    <div class="cinematic-img-frame">
+                        <img src="images/about_studio.png" alt="Natuaralview Photography Studio Setup" class="cinematic-img">
+                        <div class="frame-orange-border"></div>
+                        <div class="overlay-glow"></div>
+                    </div>
+                </div>
+                <div class="right-side reveal-right">
+                    <span class="section-tag">Hyderabad's Premium Photographers</span>
+                    <h2 class="section-title">Preserving Emotions For Generations</h2>
+                    <p class="about-quote">“We believe photography is more than pictures — it is preserving emotions for generations.”</p>
+                    <p class="about-desc">
+                        At <strong>Natuaralview Photography</strong>, we craft high-end visual masterpieces that tell your unique stories. Based in Hyderabad, we specialize in luxury wedding photography, creative kids studio sessions, stunning maternity portfolios, and candid couple shoots. 
+                    </p>
+                    <p class="about-desc">
+                        From traditional wedding rituals in Hyderabad's grand venues to intimate smiles in our specialized kids studio, our professional lighting, top-tier equipment, and creative vision capture every candid expression. We treat every click as a piece of art, ensuring your memories are crafted with cinematic perfection.
+                    </p>
+                    
+                    <!-- Animated Counters -->
+                    <div class="counters-grid" id="counters">
+                        <div class="counter-box">
+                            <span class="counter-number" data-target="950">0</span><span class="plus">+</span>
+                            <span class="counter-label">Happy Clients</span>
+                        </div>
+                        <div class="counter-box">
+                            <span class="counter-number" data-target="450">0</span><span class="plus">+</span>
+                            <span class="counter-label">Weddings Covered</span>
+                        </div>
+                        <div class="counter-box">
+                            <span class="counter-number" data-target="600">0</span><span class="plus">+</span>
+                            <span class="counter-label">Baby Shoots</span>
+                        </div>
+                        <div class="counter-box">
+                            <span class="counter-number" data-target="10">0</span><span class="plus">+</span>
+                            <span class="counter-label">Years Experience</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Luxury Services</span>
+                <h2 class="section-title">Our Premium Offerings</h2>
+                <div class="thin-orange-line"></div>
+                <p class="section-subtitle">Tailored luxury photography services designed to lock your precious moments in eternity.</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Card 1 -->
+                <div class="service-card reveal-up">
+                    <div class="service-img-wrapper">
+                        <img src="images/hero_wedding.png" alt="Wedding Photography" class="service-img">
+                        <div class="service-overlay"></div>
+                    </div>
+                    <div class="service-info">
+                        <i class="fa-solid fa-ring service-icon"></i>
+                        <h3 class="service-card-title">Wedding Photography</h3>
+                        <p class="service-card-desc">Cinematic wedding coverage capturing royal aesthetics and authentic emotions of your sacred rituals.</p>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="service-card reveal-up">
+                    <div class="service-img-wrapper">
+                        <img src="images/hero_couple.png" alt="Engagement Shoots" class="service-img">
+                        <div class="service-overlay"></div>
+                    </div>
+                    <div class="service-info">
+                        <i class="fa-solid fa-heart-pulse service-icon"></i>
+                        <h3 class="service-card-title">Engagement Shoots</h3>
+                        <p class="service-card-desc">Beautiful closeups, candid laughter, and modern romance visuals as you take your first step together.</p>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="service-card reveal-up">
+                    <div class="service-img-wrapper">
+                        <img src="images/gallery1.png" alt="Haldi Shoots" class="service-img">
+                        <div class="service-overlay"></div>
+                    </div>
+                    <div class="service-info">
+                        <i class="fa-solid fa-spray-can-sparkles service-icon"></i>
+                        <h3 class="service-card-title">Haldi Shoots</h3>
+                        <p class="service-card-desc">Vibrant yellow & orange splash ceremonies full of joy, floral showers, and candid celebrations.</p>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="service-card reveal-up">
+                    <div class="service-img-wrapper">
+                        <img src="images/hero_maternity.png" alt="Maternity Shoots" class="service-img">
+                        <div class="service-overlay"></div>
+                    </div>
+                    <div class="service-info">
+                        <i class="fa-solid fa-person-breastfeeding service-icon"></i>
+                        <h3 class="service-card-title">Maternity Shoots</h3>
+                        <p class="service-card-desc">Sleek, elegant, and artistic maternal portraits celebrating the glow of a new beginning.</p>
+                    </div>
+                </div>
+                <!-- Card 5 -->
+                <div class="service-card reveal-up">
+                    <div class="service-img-wrapper">
+                        <img src="images/hero_kids.png" alt="Kids Photography" class="service-img">
+                        <div class="service-overlay"></div>
+                    </div>
+                    <div class="service-info">
+                        <i class="fa-solid fa-baby service-icon"></i>
+                        <h3 class="service-card-title">Kids Photography</h3>
+                        <p class="service-card-desc">Magical children portraits featuring creative props, balloon arches, and absolute comfort.</p>
+                    </div>
+                </div>
+                <!-- Card 6 -->
+                <div class="service-card reveal-up">
+                    <div class="service-img-wrapper">
+                        <img src="images/kids_setup.png" alt="Birthday Shoots" class="service-img">
+                        <div class="service-overlay"></div>
+                    </div>
+                    <div class="service-info">
+                        <i class="fa-solid fa-cake-candles service-icon"></i>
+                        <h3 class="service-card-title">Birthday Shoots</h3>
+                        <p class="service-card-desc">Fun, colorful, and emotional documentation of cake smashes and milestone birthday events.</p>
+                    </div>
+                </div>
+                <!-- Card 7 -->
+                <div class="service-card reveal-up">
+                    <div class="service-img-wrapper">
+                        <img src="images/gallery2.png" alt="Half Saree Shoots" class="service-img">
+                        <div class="service-overlay"></div>
+                    </div>
+                    <div class="service-info">
+                        <i class="fa-solid fa-gem service-icon"></i>
+                        <h3 class="service-card-title">Half Saree Shoots</h3>
+                        <p class="service-card-desc">Capturing the traditional transition of south Indian girls with rich royal backgrounds.</p>
+                    </div>
+                </div>
+                <!-- Card 8 -->
+                <div class="service-card reveal-up">
+                    <div class="service-img-wrapper">
+                        <img src="images/hero_couple.png" alt="Outdoor Couple Shoots" class="service-img">
+                        <div class="service-overlay"></div>
+                    </div>
+                    <div class="service-info">
+                        <i class="fa-solid fa-camera-retro service-icon"></i>
+                        <h3 class="service-card-title">Outdoor Couple Shoots</h3>
+                        <p class="service-card-desc">Cinematic pre-wedding and post-wedding outdoor sessions in picturesque landscapes.</p>
+                    </div>
+                </div>
+                <!-- Card 9 -->
+                <div class="service-card reveal-up">
+                    <div class="service-img-wrapper">
+                        <img src="images/gallery3.png" alt="House Ceremony Photography" class="service-img">
+                        <div class="service-overlay"></div>
+                    </div>
+                    <div class="service-info">
+                        <i class="fa-solid fa-house-chimney-window service-icon"></i>
+                        <h3 class="service-card-title">House Ceremony</h3>
+                        <p class="service-card-desc">Warm home ceremony documentations (housewarming, pujas) filled with intimacy and traditions.</p>
+                    </div>
+                </div>
+                <!-- Card 10 -->
+                <div class="service-card reveal-up">
+                    <div class="service-img-wrapper">
+                        <img src="images/hero_maternity.png" alt="Baby Shower Shoots" class="service-img">
+                        <div class="service-overlay"></div>
+                    </div>
+                    <div class="service-info">
+                        <i class="fa-solid fa-gift service-icon"></i>
+                        <h3 class="service-card-title">Baby Shower Shoots</h3>
+                        <p class="service-card-desc">Warm emotions, traditional rites, and family anticipation captured beautifully.</p>
+                    </div>
+                </div>
+                <!-- Card 11 -->
+                <div class="service-card reveal-up">
+                    <div class="service-img-wrapper">
+                        <img src="images/about_studio.png" alt="Cinematic Videography" class="service-img">
+                        <div class="service-overlay"></div>
+                    </div>
+                    <div class="service-info">
+                        <i class="fa-solid fa-video service-icon"></i>
+                        <h3 class="service-card-title">Cinematic Videography</h3>
+                        <p class="service-card-desc">Ultra-HD story films, teasers, pre-wedding reels, and luxury event video documentaries.</p>
+                    </div>
+                </div>
+                <!-- Card 12 -->
+                <div class="service-card reveal-up">
+                    <div class="service-img-wrapper">
+                        <img src="images/hero_wedding.png" alt="Traditional Events" class="service-img">
+                        <div class="service-overlay"></div>
+                    </div>
+                    <div class="service-info">
+                        <i class="fa-solid fa-umbrella-beach service-icon"></i>
+                        <h3 class="service-card-title">Traditional Events</h3>
+                        <p class="service-card-desc">End-to-end event documentation with high attention to color, guests, and cultural customs.</p>
+                    </div>
+                </div>
+                <!-- Card 13 -->
+                <div class="service-card reveal-up">
+                    <div class="service-img-wrapper">
+                        <img src="images/gallery1.png" alt="Family Portraits" class="service-img">
+                        <div class="service-overlay"></div>
+                    </div>
+                    <div class="service-info">
+                        <i class="fa-solid fa-people-group service-icon"></i>
+                        <h3 class="service-card-title">Family Portraits</h3>
+                        <p class="service-card-desc">Timeless, coordinated family studio portraits representing love, legacy, and generational unity.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section" id="gallery">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Premium Showcase</span>
+                <h2 class="section-title">The Masterpiece Gallery</h2>
+                <div class="thin-orange-line"></div>
+                <p class="section-subtitle">Filter through our selected luxury frames spanning across weddings, kids studio, and outdoor portraits.</p>
+            </div>
+
+            <!-- Gallery Filter Buttons -->
+            <div class="gallery-filters reveal-up">
+                <button class="filter-btn active" data-filter="all">All Frames</button>
+                <button class="filter-btn" data-filter="wedding">Wedding</button>
+                <button class="filter-btn" data-filter="engagement">Engagement</button>
+                <button class="filter-btn" data-filter="kids">Kids</button>
+                <button class="filter-btn" data-filter="maternity">Maternity</button>
+                <button class="filter-btn" data-filter="outdoor">Outdoor</button>
+                <button class="filter-btn" data-filter="haldi">Haldi</button>
+                <button class="filter-btn" data-filter="halfsaree">Half Saree</button>
+                <button class="filter-btn" data-filter="birthday">Birthday</button>
+            </div>
+
+            <!-- Masonry Grid -->
+            <div class="gallery-masonry" id="gallery-masonry">
+                <!-- Item 1 -->
+                <div class="gallery-item wedding engagement active" data-category="wedding engagement">
+                    <div class="gallery-img-wrapper">
+                        <img src="images/hero_wedding.png" alt="Luxury Wedding Couple Frame" loading="lazy">
+                        <div class="gallery-hover-overlay">
+                            <span class="gallery-item-category">Wedding / Engagement</span>
+                            <h4 class="gallery-item-title">Sacred Bond of Love</h4>
+                            <span class="view-large-btn"><i class="fa-solid fa-expand"></i> View Large</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Item 2 -->
+                <div class="gallery-item kids birthday active" data-category="kids birthday">
+                    <div class="gallery-img-wrapper">
+                        <img src="images/hero_kids.png" alt="Baby Boy Royal Chair Frame" loading="lazy">
+                        <div class="gallery-hover-overlay">
+                            <span class="gallery-item-category">Kids / Birthday</span>
+                            <h4 class="gallery-item-title">Royal Childhood Memories</h4>
+                            <span class="view-large-btn"><i class="fa-solid fa-expand"></i> View Large</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Item 3 -->
+                <div class="gallery-item maternity active" data-category="maternity">
+                    <div class="gallery-img-wrapper">
+                        <img src="images/hero_maternity.png" alt="Maternity Flowing Dress Frame" loading="lazy">
+                        <div class="gallery-hover-overlay">
+                            <span class="gallery-item-category">Maternity</span>
+                            <h4 class="gallery-item-title">Grace of Motherhood</h4>
+                            <span class="view-large-btn"><i class="fa-solid fa-expand"></i> View Large</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Item 4 -->
+                <div class="gallery-item outdoor couple active" data-category="outdoor">
+                    <div class="gallery-img-wrapper">
+                        <img src="images/hero_couple.png" alt="Couple Outdoor Sunset Frame" loading="lazy">
+                        <div class="gallery-hover-overlay">
+                            <span class="gallery-item-category">Outdoor / Couple</span>
+                            <h4 class="gallery-item-title">Whispers of the Wind</h4>
+                            <span class="view-large-btn"><i class="fa-solid fa-expand"></i> View Large</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Item 5 -->
+                <div class="gallery-item haldi active" data-category="haldi">
+                    <div class="gallery-img-wrapper">
+                        <img src="images/gallery1.png" alt="Haldi Yellow Ceremony" loading="lazy">
+                        <div class="gallery-hover-overlay">
+                            <span class="gallery-item-category">Haldi</span>
+                            <h4 class="gallery-item-title">Turmeric Sunshine</h4>
+                            <span class="view-large-btn"><i class="fa-solid fa-expand"></i> View Large</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Item 6 -->
+                <div class="gallery-item halfsaree active" data-category="halfsaree">
+                    <div class="gallery-img-wrapper">
+                        <img src="images/gallery2.png" alt="Traditional Half Saree Frame" loading="lazy">
+                        <div class="gallery-hover-overlay">
+                            <span class="gallery-item-category">Half Saree</span>
+                            <h4 class="gallery-item-title">Heritage Elegance</h4>
+                            <span class="view-large-btn"><i class="fa-solid fa-expand"></i> View Large</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Item 7 -->
+                <div class="gallery-item kids active" data-category="kids">
+                    <div class="gallery-img-wrapper">
+                        <img src="images/kids_setup.png" alt="Kids Studio Balloon Arch Frame" loading="lazy">
+                        <div class="gallery-hover-overlay">
+                            <span class="gallery-item-category">Kids Setup</span>
+                            <h4 class="gallery-item-title">Balloon Land Adventures</h4>
+                            <span class="view-large-btn"><i class="fa-solid fa-expand"></i> View Large</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Item 8 -->
+                <div class="gallery-item wedding active" data-category="wedding">
+                    <div class="gallery-img-wrapper">
+                        <img src="images/gallery3.png" alt="Wedding Candid Emotion" loading="lazy">
+                        <div class="gallery-hover-overlay">
+                            <span class="gallery-item-category">Wedding</span>
+                            <h4 class="gallery-item-title">Candid Tears of Joy</h4>
+                            <span class="view-large-btn"><i class="fa-solid fa-expand"></i> View Large</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Premium Lightbox Overlay -->
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <button class="lightbox-prev" aria-label="Previous image"><i class="fa-solid fa-chevron-left"></i></button>
+        <div class="lightbox-content">
+            <img src="" id="lightbox-img" alt="Large view">
+            <div class="lightbox-caption" id="lightbox-caption"></div>
+        </div>
+        <button class="lightbox-next" aria-label="Next image"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+
+    <!-- Special Kids Studio Section -->
+    <section class="kids-studio-section" id="kids-studio">
+        <div class="kids-glow-overlay"></div>
+        <div class="container">
+            <div class="split-layout reverse">
+                <div class="left-side reveal-right">
+                    <div class="cinematic-img-frame">
+                        <img src="images/kids_setup.png" alt="Magical Kids Studio Environment" class="cinematic-img">
+                        <div class="frame-orange-border"></div>
+                        <div class="overlay-glow orange"></div>
+                    </div>
+                </div>
+                <div class="right-side reveal-left">
+                    <span class="section-tag orange-tag">Magical Kids Studio</span>
+                    <h2 class="section-title">Where Little Steps Create Timeless Stories</h2>
+                    <p class="kids-quote">“Because childhood deserves to be remembered beautifully.”</p>
+                    <p class="about-desc">
+                        Our state-of-the-art Hyderabad kids studio is fully air-conditioned, sanitized, and meticulously decorated to ensure comfort and fun. We design custom themes for baby portraiture, from royal balloon structures to classic wooden props and plush setups.
+                    </p>
+                    
+                    <ul class="kids-props-list">
+                        <li><i class="fa-solid fa-circle-check"></i> <span><strong>Balloon Setups:</strong> Organic structures customized to match themes.</span></li>
+                        <li><i class="fa-solid fa-circle-check"></i> <span><strong>Baby Props:</strong> Certified wooden toys, vintage baskets, and soft blankets.</span></li>
+                        <li><i class="fa-solid fa-circle-check"></i> <span><strong>Birthday Setups:</strong> Personalized boards, cake-smash areas.</span></li>
+                        <li><i class="fa-solid fa-circle-check"></i> <span><strong>Royal Kids Chair:</strong> Premium velvet throne for your little prince & princess.</span></li>
+                    </ul>
+
+                    <p class="kids-quote-small">“Tiny feet create the biggest memories.”</p>
+                    <a href="#contact" class="btn btn-primary orange-btn">Book Studio Session</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wedding Experience Section -->
+    <section class="wedding-section" id="wedding">
+        <!-- Floating Particles Canvas -->
+        <canvas id="particle-canvas"></canvas>
+        
+        <div class="container relative-z">
+            <div class="section-header text-center">
+                <span class="section-tag">Cinematic Love Stories</span>
+                <h2 class="section-title">The Royal Wedding Experience</h2>
+                <div class="thin-orange-line"></div>
+            </div>
+
+            <div class="wedding-storytext reveal-up">
+                <h3 class="wedding-quote">“Every wedding is a timeless film of emotions.”</h3>
+                <p class="wedding-desc">
+                    We capture the luxury aesthetics of Hyderabad's signature weddings. From the colorful vibes of a Haldi ritual to the holy moments of the Jeelakarra Bellam, our team stays invisible, capturing candid tears, high-fashion portraiture, and royal moments.
+                </p>
+                <p class="wedding-desc">
+                    "From sacred rituals to candid smiles, we capture every unforgettable frame."
+                </p>
+                <div class="wedding-actions text-center">
+                    <a href="#contact" class="btn btn-primary">Check Availability</a>
+                </div>
+            </div>
+
+            <div class="wedding-visuals-grid">
+                <div class="wedding-visual reveal-left">
+                    <img src="images/hero_wedding.png" alt="Indian Bride Closeup">
+                    <div class="visual-overlay">
+                        <span>Royal Traditional Aesthetics</span>
+                    </div>
+                </div>
+                <div class="wedding-visual reveal-right">
+                    <img src="images/gallery3.png" alt="Candid Couple Moment">
+                    <div class="visual-overlay">
+                        <span>Cinematic Couple Portraits</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Locations Section -->
+    <section class="locations-section" id="locations">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Our Studio & Beyond</span>
+                <h2 class="section-title">Where to Find Us</h2>
+                <div class="thin-orange-line"></div>
+                <p class="section-subtitle">Serving Hyderabad and selected premium destinations worldwide.</p>
+            </div>
+
+            <div class="locations-grid">
+                <!-- Location Details -->
+                <div class="location-card reveal-left">
+                    <i class="fa-solid fa-map-location-dot location-icon"></i>
+                    <h3>Available Across Hyderabad</h3>
+                    <p>Our main luxury photography studio is situated in Hyderabad, Telangana. We are fully equipped with cinematic camera setups, specialized baby areas, and royal wedding consulting rooms.</p>
+                    
+                    <ul class="location-list">
+                        <li><i class="fa-solid fa-location-dot"></i> Jubilee Hills & Banjara Hills</li>
+                        <li><i class="fa-solid fa-location-dot"></i> Gachibowli & Madhapur</li>
+                        <li><i class="fa-solid fa-location-dot"></i> Secunderabad & Hyderabad Outer Ring Road</li>
+                        <li><i class="fa-solid fa-plane-departure"></i> Available for Destination Shoots Worldwide</li>
+                    </ul>
+
+                    <div class="location-badge">
+                        <i class="fa-solid fa-award"></i>
+                        <span>Hyderabad's Elite Wedding Studio</span>
+                    </div>
+                </div>
+
+                <!-- Custom Map Container -->
+                <div class="map-card reveal-right">
+                    <div class="map-overlay">
+                        <div class="map-pin">
+                            <i class="fa-solid fa-location-crosshairs pin-icon"></i>
+                            <div class="pulse-ring"></div>
+                        </div>
+                        <div class="map-info-box">
+                            <h4>NATUARALVIEW STUDIO</h4>
+                            <p>Premium Luxury Studio, Jubilee Hills, Hyderabad</p>
+                            <a href="#contact" class="btn btn-mini">Get Directions</a>
+                        </div>
+                    </div>
+                    <!-- Stylized dark map canvas placeholder -->
+                    <div class="dark-map-canvas">
+                        <div class="grid-line horizontal-1"></div>
+                        <div class="grid-line horizontal-2"></div>
+                        <div class="grid-line vertical-1"></div>
+                        <div class="grid-line vertical-2"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="blog-section" id="blog">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Photography Guides</span>
+                <h2 class="section-title">Insights & Inspirations</h2>
+                <div class="thin-orange-line"></div>
+            </div>
+
+            <div class="blog-grid">
+                <!-- Blog 1 -->
+                <article class="blog-card reveal-up">
+                    <div class="blog-img-wrapper">
+                        <img src="images/hero_wedding.png" alt="Best wedding poses">
+                        <div class="blog-date">May 28, 2026</div>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-tag">Wedding Guide</span>
+                        <h3 class="blog-title">Mastering the Art of Candid Wedding Poses</h3>
+                        <p class="blog-desc">How to look naturally elegant and capture authentic emotions without feeling overly posed on your big day in Hyderabad.</p>
+                        <a href="#blog" class="blog-link">Read Guide <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                </article>
+                <!-- Blog 2 -->
+                <article class="blog-card reveal-up">
+                    <div class="blog-img-wrapper">
+                        <img src="images/hero_kids.png" alt="Kids photography ideas">
+                        <div class="blog-date">May 15, 2026</div>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-tag">Kids Tips</span>
+                        <h3 class="blog-title">Creative Kids Photography & Prop Setup Ideas</h3>
+                        <p class="blog-desc">A breakdown of the safest and most visually stunning props, balloon configurations, and styling tips for baby shoots.</p>
+                        <a href="#blog" class="blog-link">Read Guide <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                </article>
+                <!-- Blog 3 -->
+                <article class="blog-card reveal-up">
+                    <div class="blog-img-wrapper">
+                        <img src="images/hero_maternity.png" alt="Maternity styling tips">
+                        <div class="blog-date">May 02, 2026</div>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-tag">Maternity</span>
+                        <h3 class="blog-title">Luxury Maternity Shoot Styling & Gown Choices</h3>
+                        <p class="blog-desc">Select the perfect flowing gowns, colors, and outdoor sunset backdrops to emphasize your beautiful motherhood journey.</p>
+                        <a href="#blog" class="blog-link">Read Guide <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                </article>
+                <!-- Blog 4 -->
+                <article class="blog-card reveal-up">
+                    <div class="blog-img-wrapper">
+                        <img src="images/hero_couple.png" alt="Outdoor shoot inspirations">
+                        <div class="blog-date">Apr 24, 2026</div>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-tag">Couple Shoot</span>
+                        <h3 class="blog-title">Stunning Outdoor Shoot Locations in Hyderabad</h3>
+                        <p class="blog-desc">From historical heritage sites to modern lake vistas, discover the most cinematic spots for outdoor couple photography.</p>
+                        <a href="#blog" class="blog-link">Read Guide <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                </article>
+                <!-- Blog 5 -->
+                <article class="blog-card reveal-up">
+                    <div class="blog-img-wrapper">
+                        <img src="images/gallery2.png" alt="Traditional photography concepts">
+                        <div class="blog-date">Apr 10, 2026</div>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-tag">Traditional</span>
+                        <h3 class="blog-title">Traditional Photography: Reviving Heritage Framing</h3>
+                        <p class="blog-desc">Tips on capturing half-saree events, house ceremonies, and family portraits with royal traditional framing.</p>
+                        <a href="#blog" class="blog-link">Read Guide <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Client Reviews</span>
+                <h2 class="section-title">Endorsements of Elegance</h2>
+                <div class="thin-orange-line"></div>
+            </div>
+
+            <!-- Testimonial Slider Carousel -->
+            <div class="testimonial-carousel-container reveal-up">
+                <div class="testimonial-carousel" id="testimonial-carousel">
+                    <!-- Slide 1 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                            <p class="testimonial-quote">
+                                “We booked Natuaralview Photography for our wedding at Taj Falaknuma. The cinematic style and candid emotions they captured were absolutely stunning. Every single picture looks like a frame from a luxury film! The team is incredibly professional and cooperative.”
+                            </p>
+                            <div class="testimonial-user">
+                                <div class="user-avatar"><i class="fa-solid fa-user-tie"></i></div>
+                                <div class="user-info">
+                                    <h4>Anirudh & Divya</h4>
+                                    <span>Wedding Client, Hyderabad</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                            <p class="testimonial-quote">
+                                “Their specialized kids studio is magical. They took time and patient steps to ensure my 1-year-old was smiling and comfortable. The balloon setup, royal chair, and warm lighting photos are the best birthday memories we could have asked for.”
+                            </p>
+                            <div class="testimonial-user">
+                                <div class="user-avatar"><i class="fa-solid fa-user-astronaut"></i></div>
+                                <div class="user-info">
+                                    <h4>Dr. Prathyusha Reddy</h4>
+                                    <span>Kids Studio Client</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 3 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                            <p class="testimonial-quote">
+                                “The outdoor couple shoot was a dream. The photographers helped us feel totally natural, and their choice of sunset lighting was pure gold. If you want luxury storytelling that captures your actual emotions, choose Natuaralview.”
+                            </p>
+                            <div class="testimonial-user">
+                                <div class="user-avatar"><i class="fa-solid fa-user"></i></div>
+                                <div class="user-info">
+                                    <h4>Vikram & Sneha</h4>
+                                    <span>Couple Shoot Client</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carousel Controls -->
+                <div class="carousel-nav">
+                    <button class="carousel-control prev" id="carousel-prev" aria-label="Previous slide"><i class="fa-solid fa-chevron-left"></i></button>
+                    <div class="carousel-dots" id="carousel-dots"></div>
+                    <button class="carousel-control next" id="carousel-next" aria-label="Next slide"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="split-layout">
+                <!-- Contact Info -->
+                <div class="left-side reveal-left">
+                    <span class="section-tag orange-tag">Get in Touch</span>
+                    <h2 class="section-title">Let's Craft Your Story</h2>
+                    <p class="about-desc">
+                        Have a date in mind? Or want to consult about wedding decors, kids shoot setups, or custom portfolios? Fill out the form, or reach out to us directly through WhatsApp or Instagram. Let's make your memories timeless.
+                    </p>
+
+                    <div class="contact-details">
+                        <div class="contact-detail-item">
+                            <div class="detail-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="detail-text">
+                                <span>Phone Number</span>
+                                <p><a href="tel:+919876543210">+91 98765 43210</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <div class="detail-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="detail-text">
+                                <span>Email Address</span>
+                                <p><a href="mailto:hello@natuaralview.com">hello@natuaralview.com</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <div class="detail-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="detail-text">
+                                <span>Jubilee Hills Studio</span>
+                                <p>Plot 452, Road No 36, Near Metro Station, Jubilee Hills, Hyderabad - 500033</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links-container">
+                        <span>Follow Our Feeds</span>
+                        <div class="social-links">
+                            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Youtube"><i class="fa-brands fa-youtube"></i></a>
+                            <a href="https://whatsapp.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn whatsapp-highlight" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="right-side reveal-right">
+                    <div class="contact-form-wrapper">
+                        <h3 class="form-title">Consultation Enquiry</h3>
+                        <form class="contact-form" id="contact-form">
+                            <div class="form-group-row">
+                                <div class="form-group">
+                                    <label for="name">Your Full Name *</label>
+                                    <input type="text" id="name" required placeholder="e.g. Rahul Sharma">
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone">Phone Number *</label>
+                                    <input type="tel" id="phone" required placeholder="e.g. +91 98765 43210">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" required placeholder="e.g. rahul@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="service-type">Select Photography Service *</label>
+                                <select id="service-type" required>
+                                    <option value="" disabled selected>Choose a Service</option>
+                                    <option value="wedding">Wedding Photography</option>
+                                    <option value="engagement">Engagement Shoot</option>
+                                    <option value="haldi">Haldi Ceremony Shoot</option>
+                                    <option value="maternity">Maternity Shoot</option>
+                                    <option value="kids">Kids Photography</option>
+                                    <option value="birthday">Birthday Ceremony / Cake Smash</option>
+                                    <option value="halfsaree">Half Saree Ceremony</option>
+                                    <option value="couple">Outdoor Couple Shoot</option>
+                                    <option value="other">Other Events / Videography</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="shoot-date">Planned Event Date (Optional)</label>
+                                <input type="date" id="shoot-date">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Describe Your Dream Shoot *</label>
+                                <textarea id="message" rows="5" required placeholder="Tell us about the venue, themes, duration, or any custom ideas..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary form-submit-btn">Send Enquiry <i class="fa-solid fa-paper-plane"></i></button>
+                        </form>
+                        <div id="form-status-message" class="form-status"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col branding-col">
+                    <h3 class="footer-logo">NATUARALVIEW</h3>
+                    <p class="footer-desc">Hyderabad's leading elite studio, translating temporary emotions into generations of visual art. Specializing in luxury wedding narratives, child portraiture, and maternity experiences.</p>
+                </div>
+                <div class="footer-col links-col">
+                    <h4>Studio Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col links-col">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="#kids-studio">Kids Studio</a></li>
+                        <li><a href="#wedding">Wedding Experience</a></li>
+                        <li><a href="#locations">Studio Locations</a></li>
+                        <li><a href="#blog">Photography Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col contact-col">
+                    <h4>Quick Booking</h4>
+                    <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+                    <p><i class="fa-solid fa-envelope"></i> hello@natuaralview.com</p>
+                    <a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer" class="footer-whatsapp"><i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp</a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Natuaralview Photography. All Rights Reserved. Crafted with cinematic passion.</p>
+                <div class="footer-socials">
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="Youtube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- GSAP Animation Engine via CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <!-- Vanilla JS Code -->
+    <script src="script.js"></script>
+</body>
+</html>
